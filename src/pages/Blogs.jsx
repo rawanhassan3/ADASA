@@ -1,6 +1,6 @@
 import { useEffect, useState, useMemo } from "react";
 import Index2 from "../components/Index2";
-import CardBlog from "../components/CardBlog";
+import CardBlog from "../components/Cardblog";
 
 const ALL_TAB = "جميع المقالات";
 
